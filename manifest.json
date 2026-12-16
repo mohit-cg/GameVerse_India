@@ -1,0 +1,45 @@
+{
+  "packTitle": "GameVerse India — Codex Evidence Pack",
+  "generatedDate": "2026-12-17",
+  "timezone": "Asia/Kolkata (IST, UTC+05:30)",
+  "threadId": "01a2806f-b5af-7400-a615-2295729becd0",
+  "threadTitle": "Build GameVerse India website",
+  "note": "Conversation messages are timestamped at turn-level granularity; exact per-message times are unavailable.",
+  "files": [
+    {
+      "path": "conversation.json",
+      "sizeBytes": 5489,
+      "sha256": "8c170e09e1591028b026a308be63e27d2803bff0aabcc48fb718c8b69f159db9"
+    },
+    {
+      "path": "conversation.md",
+      "sizeBytes": 4479,
+      "sha256": "8d1b59a41efa7c0ab801f6873d0c465d1d508836e94f87aaeb3ba03ab32481f0"
+    },
+    {
+      "path": "README.md",
+      "sizeBytes": 1962,
+      "sha256": "55b1fde761ba8fb620b1070ff36645bc4121d9f8c550ed7e495551972760dd78"
+    },
+    {
+      "path": "site/gameverse-india.zip",
+      "sizeBytes": 23041,
+      "sha256": "7e5e0763d607ca06b28895e02dabc77a1f94dd926d1a9a491aab966abd0ec1f8"
+    },
+    {
+      "path": "site/index.html",
+      "sizeBytes": 27902,
+      "sha256": "f501cb74903280b026753ec3f736f40a017627cb4ba7ad1fea470d4206b70efc"
+    },
+    {
+      "path": "site/script.js",
+      "sizeBytes": 6405,
+      "sha256": "25db60ff58935a37c2b3810053c9b7bdabbfb2c1d55e61341aef94e9f321d0e8"
+    },
+    {
+      "path": "site/styles.css",
+      "sizeBytes": 51641,
+      "sha256": "1d68386642d3aae8724e5ca2529b629afcfd7edbaa986ceda2baf341ee3f0cbc"
+    }
+  ]
+}
